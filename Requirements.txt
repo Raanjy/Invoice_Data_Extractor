@@ -1,0 +1,11 @@
+pdfplumber
+pytesseract
+pdf2image
+pandas
+openpyxl
+python-dateutil
+Pillow
+pdfminer.six
+tabula-py
+camelot-py[cv]
+python-dotenv
